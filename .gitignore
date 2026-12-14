@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
+
+# IDE / 环境
+.idea/
+.DS_Store
+Thumbs.db
+
+# 第三方程序目录
+Nginx/
+Redis-x64-*/
